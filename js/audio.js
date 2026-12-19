@@ -309,6 +309,7 @@ const PROFILES = {
   desert: { root: 53, scale: [0, 1, 4, 5, 7, 8, 10], step: 0.4, inst: 'pluck', dens: 0.38, drone: 0.05, oct: [0, 12] },
   snow:   { root: 54, scale: [0, 2, 3, 7, 10], step: 0.6, inst: 'bell', dens: 0.2, drone: 0.045, oct: [12, 24] },
   ash:    { root: 48, scale: [0, 1, 3, 6, 7, 10], step: 0.55, inst: 'horn', dens: 0.22, drone: 0.06, oct: [0], lp: 260 },
+  title:  { root: 50, scale: [0, 2, 3, 5, 7, 8, 10], step: 0.62, inst: 'horn', dens: 0.3, drone: 0.06, oct: [0, 12], lp: 380 },
   boss:   { root: 45, scale: [0, 1, 3, 5, 6, 8], step: 0.32, inst: 'horn', dens: 0.3, drone: 0.06, oct: [0, 12], lp: 320 },
 };
 const MS = { prof: null, profId: null, drone: null, next: 0, step: 0, idx: 2, intensity: 0, boss: false };
@@ -491,8 +492,8 @@ export function updateAudio(dt) {
   if (!ac || ac.state !== 'running') return;
   const p = G.player;
   if (!p || !G.running) {
-    // menu: spokojna muzyka miasta, bez otoczenia
-    updateMusic('town', 0, false);
+    // menu: posępny motyw tytułowy, bez otoczenia
+    updateMusic('title', 0, false);
     if (AS.g) AS.g.gain.setTargetAtTime(0, ac.currentTime, 0.5);
     return;
   }

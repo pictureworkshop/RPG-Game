@@ -11,6 +11,7 @@ import { buildHud, updateHud, notify, bigNotice, hideTooltip } from './ui/hud.js
 import { initPanels, togglePanel, closeAll, refresh, dropCursorToGround, showDeath, showHelp, STASH_SIZE, anyOpen } from './ui/panels.js';
 import { initMinimap, drawMinimap } from './ui/map.js';
 import { showMenu } from './ui/menu.js';
+import { showTitle } from './ui/title.js';
 import { saveGame, loadStash } from './save.js';
 import { dist, clamp } from './util.js';
 import { updateAudio, toggleMute, sfx } from './audio.js';
@@ -332,7 +333,7 @@ function frame(now) {
 }
 requestAnimationFrame(frame);
 
-showMenu(startGame);
+showTitle(() => showMenu(startGame));
 window.__G = G; // pomoc przy debugowaniu w konsoli
 // klik przycisków interfejsu
 addEventListener('click', (e) => { if (e.target.closest && e.target.closest('button')) sfx('click'); }, true);

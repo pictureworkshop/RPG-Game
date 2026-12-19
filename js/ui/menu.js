@@ -6,12 +6,14 @@ import { drawRig, classPreviewLook, gearLook } from '../rig.js';
 import { regionName } from '../world.js';
 import { esc } from '../util.js';
 import { showSettings } from './panels.js';
+import { startTitleBg, stopTitleBg } from './title.js';
 
 let onStart = null;
 export function showMenu(startCb) {
   onStart = startCb;
   const el = document.querySelector('#menu');
   el.style.display = 'flex';
+  startTitleBg();
   const chars = loadChars().sort((a, b) => (b.lastPlayed || 0) - (a.lastPlayed || 0));
   if (!chars.length) return showCreate();
   el.innerHTML = `<div class="menu-box">
@@ -43,6 +45,7 @@ export function showMenu(startCb) {
 }
 
 export function hideMenu() {
+  stopTitleBg();
   const el = document.querySelector('#menu');
   el.style.display = 'none';
   el.innerHTML = '';
