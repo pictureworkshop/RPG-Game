@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Kroniki Popiołu
+Comment=Izometryczne RPG akcji — uruchamia grę w przeglądarce
+Exec=bash "/home/maciek/Dokumenty/RPG/uruchom.sh"
+Path=/home/maciek/Dokumenty/RPG
+Icon=/home/maciek/Dokumenty/RPG/ikona.svg
+Terminal=true
+Categories=Game;RolePlaying;

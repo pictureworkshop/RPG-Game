@@ -1,0 +1,102 @@
+// Definicje statystyk: opisy tekstowe (używane przez przedmioty, drzewo pasywne, kartę postaci)
+const p = (v) => (v > 0 ? '+' : '') + (Math.round(v * 10) / 10);
+
+export const STAT_TEXT = {
+  str: (v) => `${p(v)} do Siły`,
+  dex: (v) => `${p(v)} do Zręczności`,
+  int: (v) => `${p(v)} do Inteligencji`,
+  vit: (v) => `${p(v)} do Witalności`,
+  allAttr: (v) => `${p(v)} do wszystkich atrybutów`,
+  life: (v) => `${p(v)} do maksymalnego życia`,
+  lifePct: (v) => `${p(v)}% maksymalnego życia`,
+  lifeRegen: (v) => `${p(v)} regeneracji życia na sekundę`,
+  lifeRegenPct: (v) => `Regeneruje ${p(v)}% życia na sekundę`,
+  lifeOnHit: (v) => `${p(v)} życia za każde trafienie`,
+  lifeLeech: (v) => `${p(v)}% obrażeń wraca jako życie`,
+  lifeOnKill: (v) => `${p(v)} życia za zabicie wroga`,
+  mana: (v) => `${p(v)} do maksymalnej many`,
+  manaPct: (v) => `${p(v)}% maksymalnej many`,
+  manaRegen: (v) => `${p(v)} regeneracji many na sekundę`,
+  manaRegenPct: (v) => `${p(v)}% szybkości regeneracji many`,
+  manaOnKill: (v) => `${p(v)} many za zabicie wroga`,
+  rageMax: (v) => `${p(v)} do maksymalnej Furii`,
+  rageGen: (v) => `${p(v)}% generowania Furii`,
+  armor: (v) => `${p(v)} do pancerza`,
+  armorPct: (v) => `${p(v)}% pancerza`,
+  evasion: (v) => `${p(v)} do uniku`,
+  evasionPct: (v) => `${p(v)}% uniku`,
+  block: (v) => `${p(v)}% szansy na blok`,
+  resFire: (v) => `${p(v)}% odporności na ogień`,
+  resCold: (v) => `${p(v)}% odporności na zimno`,
+  resLight: (v) => `${p(v)}% odporności na błyskawice`,
+  resAll: (v) => `${p(v)}% odporności na żywioły`,
+  dr: (v) => `${p(v)}% redukcji otrzymywanych obrażeń`,
+  thorns: (v) => `Odbija ${Math.round(v)} obrażeń atakującym`,
+  dmgPct: (v) => `${p(v)}% obrażeń`,
+  physPct: (v) => `${p(v)}% obrażeń fizycznych`,
+  firePct: (v) => `${p(v)}% obrażeń od ognia`,
+  coldPct: (v) => `${p(v)}% obrażeń od zimna`,
+  lightPct: (v) => `${p(v)}% obrażeń od błyskawic`,
+  arcanePct: (v) => `${p(v)}% obrażeń od arkanów`,
+  elemPct: (v) => `${p(v)}% obrażeń od żywiołów`,
+  meleePct: (v) => `${p(v)}% obrażeń w walce wręcz`,
+  projPct: (v) => `${p(v)}% obrażeń pocisków`,
+  spellPct: (v) => `${p(v)}% obrażeń od czarów`,
+  attackPct: (v) => `${p(v)}% obrażeń od ataków`,
+  aoePct: (v) => `${p(v)}% obszaru działania`,
+  dotPct: (v) => `${p(v)}% obrażeń w czasie`,
+  addPhys: (v) => `Dodaje ${Math.round(v[0])}–${Math.round(v[1])} obrażeń fizycznych do ataków`,
+  addFire: (v) => `Dodaje ${Math.round(v[0])}–${Math.round(v[1])} obrażeń od ognia do ataków`,
+  addCold: (v) => `Dodaje ${Math.round(v[0])}–${Math.round(v[1])} obrażeń od zimna do ataków`,
+  addLight: (v) => `Dodaje ${Math.round(v[0])}–${Math.round(v[1])} obrażeń od błyskawic do ataków`,
+  addSpell: (v) => `Dodaje ${Math.round(v[0])}–${Math.round(v[1])} obrażeń do czarów`,
+  critChance: (v) => `${p(v)}% bazowej szansy na trafienie krytyczne`,
+  critPct: (v) => `${p(v)}% szansy na trafienie krytyczne`,
+  critMult: (v) => `${p(v)}% mnożnika trafień krytycznych`,
+  atkSpeed: (v) => `${p(v)}% szybkości ataku`,
+  castSpeed: (v) => `${p(v)}% szybkości rzucania czarów`,
+  moveSpeed: (v) => `${p(v)}% szybkości ruchu`,
+  cdr: (v) => `${p(v)}% skrócenia czasu odnowienia`,
+  costRed: (v) => `${p(v)}% redukcji kosztu umiejętności`,
+  projCount: (v) => `${p(v)} dodatkowych pocisków`,
+  pierce: (v) => `Pociski przebijają ${p(v)} dodatkowych wrogów`,
+  burnChance: (v) => `${p(v)}% szansy na podpalenie`,
+  chillChance: (v) => `${p(v)}% szansy na schłodzenie`,
+  shockChance: (v) => `${p(v)}% szansy na porażenie`,
+  bleedChance: (v) => `${p(v)}% szansy na krwawienie`,
+  stunChance: (v) => `${p(v)}% szansy na ogłuszenie`,
+  goldFind: (v) => `${p(v)}% więcej złota`,
+  magicFind: (v) => `${p(v)}% rzadkości znajdowanych przedmiotów`,
+  xpPct: (v) => `${p(v)}% zdobywanego doświadczenia`,
+  potionPct: (v) => `${p(v)}% skuteczności mikstur`,
+  skillLevels: (v) => `${p(v)} do poziomu wszystkich umiejętności`,
+  dmgMore: (v) => `${v > 0 ? Math.round(v) + '% więcej' : Math.round(-v) + '% mniej'} zadawanych obrażeń`,
+  dmgTakenMore: (v) => `${v > 0 ? Math.round(v) + '% więcej' : Math.round(-v) + '% mniej'} otrzymywanych obrażeń`,
+  ks_blood: () => `Umiejętności kosztują życie zamiast many/Furii`,
+  ks_noEvasion: () => `Nie posiadasz uniku`,
+  ks_noRegen: () => `Brak regeneracji życia`,
+  ks_rageNoDecay: () => `Furia nie wygasa poza walką`,
+  ks_noPhys: () => `60% mniej obrażeń fizycznych`,
+  ks_noCrit: () => `Nie możesz trafiać krytycznie`,
+  ks_avatar: () => `Ignorujesz 30% odporności wrogów na żywioły`,
+  ks_vengeance: () => `Po otrzymaniu trafienia 20% szansy na kontratak`,
+};
+
+export function statLine(key, v) {
+  const f = STAT_TEXT[key];
+  return f ? f(v) : `${key}: ${v}`;
+}
+
+// statystyki „flagowe” – sumują się logicznie
+export const FLAG_STATS = new Set(['ks_blood', 'ks_noEvasion', 'ks_noRegen', 'ks_rageNoDecay', 'ks_noPhys', 'ks_noCrit', 'ks_avatar', 'ks_vengeance']);
+// statystyki zakresowe [min,max]
+export const RANGE_STATS = new Set(['addPhys', 'addFire', 'addCold', 'addLight', 'addSpell']);
+
+export const ELEM_COLORS = {
+  phys: '#e8e2d0',
+  fire: '#ff8a2a',
+  cold: '#7fd4ff',
+  light: '#ffe95a',
+  arcane: '#c98bff',
+};
+export const ELEM_NAMES = { phys: 'fizyczne', fire: 'od ognia', cold: 'od zimna', light: 'od błyskawic', arcane: 'od arkanów' };

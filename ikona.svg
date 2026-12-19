@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0" stop-color="#3a2414"/>
+      <stop offset="1" stop-color="#0a0605"/>
+    </radialGradient>
+    <linearGradient id="fire" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ff4a10"/>
+      <stop offset="0.6" stop-color="#ffa030"/>
+      <stop offset="1" stop-color="#ffe9a0"/>
+    </linearGradient>
+    <linearGradient id="blade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9aa0aa"/>
+      <stop offset="0.5" stop-color="#f0f2f6"/>
+      <stop offset="1" stop-color="#7a808a"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="22" fill="url(#bg)" stroke="#c9a94a" stroke-width="4"/>
+  <path d="M64 18 C78 40 92 50 88 74 C86 92 74 104 64 106 C54 104 42 92 40 74 C36 50 50 40 64 18 Z" fill="url(#fire)" opacity="0.9"/>
+  <path d="M64 46 C71 58 78 64 76 78 C74 90 69 96 64 97 C59 96 54 90 52 78 C50 64 57 58 64 46 Z" fill="#fff4c8" opacity="0.65"/>
+  <rect x="60" y="30" width="8" height="62" rx="2" fill="url(#blade)"/>
+  <path d="M60 30 L64 20 L68 30 Z" fill="#f0f2f6"/>
+  <rect x="46" y="90" width="36" height="7" rx="3" fill="#c9a94a"/>
+  <rect x="60" y="97" width="8" height="14" rx="2" fill="#5a3a20"/>
+  <circle cx="64" cy="113" r="5" fill="#c9a94a"/>
+</svg>

@@ -1,0 +1,22 @@
+KRONIKI POPIOŁU — jak uruchomić grę
+====================================
+
+Linux (KDE / Dolphin):
+  Kliknij dwukrotnie "Kroniki Popiołu.desktop" (ikona z mieczem i płomieniem).
+  Przy pierwszym uruchomieniu system może zapytać, czy ufasz temu plikowi — wybierz "Uruchom".
+  Otworzy się okno terminala z serwerem gry i przeglądarka z grą.
+
+  Albo: kliknij dwukrotnie "uruchom.sh" (lub w terminalu: ./uruchom.sh).
+
+Windows:
+  Kliknij dwukrotnie "uruchom.bat" (wymaga zainstalowanego Pythona 3).
+
+Gra działa pod adresem http://127.0.0.1:8642
+Aby wyłączyć serwer, zamknij okno terminala (albo Ctrl+C).
+Jeśli serwer już działa, ponowne uruchomienie tylko otworzy grę w przeglądarce.
+
+Zapisy postaci są trzymane w przeglądarce (localStorage) — zawsze otwieraj grę
+pod tym samym adresem i w tej samej przeglądarce, żeby widzieć swoje postacie.
+
+Uwaga: skrót .desktop zawiera pełną ścieżkę do folderu gry. Jeśli przeniesiesz folder,
+użyj "uruchom.sh" albo popraw ścieżki w pliku .desktop.
